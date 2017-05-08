@@ -3,7 +3,7 @@
  1. Create a "new api" Issue. e.g. #337
  2. Check out (or update local copy of) the master branch.
  3. Ensure master is frozen.
- 4. Update information in the documentation (conf.py and getting_going.rst). Regenerate PSyclone.pdf. Commit.
+ 4. Update information in the documentation (`conf.py` and `getting_going.rst`). Regenerate PSyclone.pdf. Commit.
  5. Update the changelog. Commit.
  6. Create a new tagged copy using git tag and push (`git push --tags`)
  7. Update information on the wiki pages (PSyclone page, latest release)
