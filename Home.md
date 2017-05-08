@@ -2,7 +2,9 @@
 
 ## Useful links
 
-Guidelines on performing a code review are [[here|CodeReview]].
+Guidelines for performing a code review are [[here|CodeReview]].
+
+Guidelines for creating a new release are [[here|NewRelease]].
 
 ## Description
 
