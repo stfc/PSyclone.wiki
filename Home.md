@@ -2,7 +2,7 @@
 
 ## Useful links
 
-CodeReview
+Guidelines on performing a code review are [[here|CodeReview]].
 
 ## Description
 
