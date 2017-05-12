@@ -5,8 +5,9 @@
  3. Ensure master is frozen.
  4. Update information in the documentation (`conf.py`, `system_specific_setup.rst` and `getting_going.rst`). Regenerate PSyclone.pdf. Commit.
  5. Update the changelog. Commit.
- 6. Create a new tagged copy using git tag and push (`git push --tags`)
- 7. Update information on the wiki pages (PSyclone page, latest release)
- 8. Tell lfric list we have a new release and summarise new features.
- 9. Tell Karen, Holly, Marion Cc Mike, Michael, Luke that we have a new release and summarise interesting new features.
- 10. Close ticket
+ 6. Create a new tagged copy using git tag (`git tag -a x.y.z`)
+ 7. Push new tag (`git push --tags`)
+ 8. Update information on the wiki pages (PSyclone page, latest release)
+ 9. Tell lfric list we have a new release and summarise new features.
+ 10. Tell Karen, Holly, Marion Cc Mike, Michael, Luke that we have a new release and summarise interesting new features.
+ 11. Close issue.
