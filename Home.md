@@ -6,6 +6,8 @@ Guidelines for performing a code review are [[here|CodeReview]].
 
 Guidelines for creating a new release are [[here|NewRelease]].
 
+Presentations and publications about PSyclone can be found [[here|Presentations]].
+
 ## Description
 
 PSyclone is a code generation and optimisation environment for the GungHo PSy layer.
