@@ -3,7 +3,7 @@
  1. Create a "new api" Issue. e.g. #337
  2. Check out (or update local copy of) the master branch.
  3. Ensure master is frozen.
- 4. Update the version number in setup.py
+ 4. Update the version number in setup.py then either uninstall and then reinstall PSyclone, or update the version number in src/psyclone/version.py
  5. Regenerate PSyclone.pdf. Commit and push
  5. Update the changelog. Commit and push
  6. Create a new tagged copy using git tag (`git tag -a x.y.z`)
