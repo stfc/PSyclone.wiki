@@ -3,8 +3,9 @@
  1. Create a "new api" Issue. e.g. #337
  2. Check out (or update local copy of) the master branch.
  3. Ensure master is frozen.
- 4. Update information in the documentation (`conf.py`, `system_specific_setup.rst` and `getting_going.rst`). Regenerate PSyclone.pdf. Commit.
- 5. Update the changelog. Commit.
+ 4. Update the version number in setup.py
+ 5. Regenerate PSyclone.pdf. Commit and push
+ 5. Update the changelog. Commit and push
  6. Create a new tagged copy using git tag (`git tag -a x.y.z`)
  7. Push new tag (`git push --tags`)
  8. Update information on the wiki pages (PSyclone page, latest release) ??? Should we update Met Office wiki ??
