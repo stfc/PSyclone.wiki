@@ -18,8 +18,9 @@ Once you are happy that your PR is ready for review please give it the "ready fo
  9. Check that any new/modified code passes pep8 (`py.test --pep8` or just `pep8 <python file>`)
  10. Check that any new/modified code passes pylint, i.e. is free from errors (but see note below) and has a score > 9/10.
  11. Generate documentation (`cd PSyclone/docs; make latexpdf`) and check that it is up-to-date if new functionality has been added in the ticket
- 12. Check that the examples work. Consider whether the ticket includes significant new functionality that would benefit from being demonstrated in an example (and if so, whether it is).
- 13. If applicable, the reviewer should attempt to build the LFRic model using the version of PSyclone on the development branch. Bear in mind that the LFRic code/build-system might need to be modified in order to actually exercise the new PSyclone features introduced in the branch.
+ 12. Check that any new functionality has been adequately described in the developers section.
+ 13. Check that the examples work. Consider whether the ticket includes significant new functionality that would benefit from being demonstrated in an example (and if so, whether it is).
+ 14. If applicable, the reviewer should attempt to build the LFRic model using the version of PSyclone on the development branch. Bear in mind that the LFRic code/build-system might need to be modified in order to actually exercise the new PSyclone features introduced in the branch.
 
 Note that pylint doesn't understand pytest and therefore reports spurious errors of the form:
 
