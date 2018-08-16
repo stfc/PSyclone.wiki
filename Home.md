@@ -28,6 +28,6 @@ The PSy layer sits in-between the Algorithm layer and the Kernel layer. Its func
 
 * add appropriate halo calls, reduction variables and global sums to ensure correct operation of the parallel code. 
 
-The PSy layer is also where any single node performance optimisations take place, such as OpenMP parallelisation for many-core architectures or OpenACC parallelisation GPU's. Please note that, the internode, distributed memory partitioning (typically MPI with domain decomposition) is taken care of separately.
+The PSy layer is also where any single node performance optimisations take place, such as OpenMP parallelisation for many-core architectures or OpenACC parallelisation GPUs. Please note that, the internode, distributed memory partitioning (typically MPI with domain decomposition) is taken care of separately.
 
 PSyclone is a tool that generates PSy layer code. This is achieved by parsing the algorithm layer code to determine the order in which kernels are called and parsing metadata about the kernels themselves. In addition to generating correct PSy code, PSyclone offers a set of optimising transformations which can be used to optimise the performance of the PSy layer.
