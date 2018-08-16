@@ -18,7 +18,7 @@ The Algorithm layer implements a codes algorithm at a relatively high level in t
 
 The Kernel layer implements the underlying science. Kernel operate on a subset of a field, typically a column, or set of columns. The Kernel operates on raw (fortran) arrays; this is primarily for performance reasons.
 
-The PSy layer sits in-between the Algorithm layer and the Kernel layer. It's functional responsibilities are to
+The PSy layer sits in-between the Algorithm layer and the Kernel layer. Its functional responsibilities are to
 
 * map from the global view of the algorithm layer to the field-subset view of the kernel layer by iterating over the appropriate space (typically mesh cells in a finite element implementation). 
 
