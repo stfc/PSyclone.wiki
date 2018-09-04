@@ -3,12 +3,13 @@
  1. Create a "new api" Issue. e.g. #337
  2. Check out (or update local copy of) the master branch.
  3. Ensure master is frozen.
- 4. Update the version number in src/psyclone/version.py. Commit and push
- 5. Regenerate PSyclone.pdf. Commit and push
- 5. Update the changelog. Commit and push
- 6. Create a new tagged copy using git tag (`git tag -a x.y.z`)
- 7. Push new tag (`git push --tags`)
- 8. Update information on the wiki pages (PSyclone page, latest release) ??? Should we update Met Office wiki ??
- 9. Tell lfric list we have a new release and summarise new features.
- 10. Tell Karen, Holly, Marion Cc Mike, Michael, Luke that we have a new release and summarise interesting new features.
- 11. Close issue.
+ 4. Ensure that the release candidate works with a released version of fparser. As part of this, ensure that the line in the `.travis.yml` file that runs the `install_optional.sh` script does *not* have the "fparser" argument.
+ 5. Update the version number in src/psyclone/version.py. Commit and push
+ 6. Regenerate PSyclone.pdf. Commit and push
+ 7. Update the changelog. Commit and push
+ 8. Create a new tagged copy using git tag (`git tag -a x.y.z`)
+ 9. Push new tag (`git push --tags`)
+ 10. Update information on the wiki pages (PSyclone page, latest release) ??? Should we update Met Office wiki ??
+ 11. Tell lfric list we have a new release and summarise new features.
+ 12. Tell Karen, Holly, Marion Cc Michael, Luke that we have a new release and summarise interesting new features.
+ 13. Close issue.
