@@ -1,7 +1,7 @@
 ## Requesting a Code Review
 
 In order to request a code review you must create a pull request (PR) on GitHub.
-Once you are happy that your PR is ready for review please give it the "ready for review" label and request a review from one or more people. (Currently Rupert [`rupertford`] or Andy [`arporter`] are your only options.) Although you can request a review from multiple people, only one review actually needs to be performed.
+Once you are happy that your PR is ready for review please give it the "ready for review" label and request a review from one or more people. (Rupert [`rupertford`], Andy [`arporter`] or Iva [`teranivy`] are your current options.) Although you can request a review from multiple people, only one review actually needs to be performed.
 
 ## Guidelines for Performing a PSyclone Code Review
 
