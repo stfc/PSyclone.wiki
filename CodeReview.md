@@ -19,8 +19,8 @@ Once you are happy that your PR is ready for review please give it the "ready fo
     compile it. Use `py.test --compile --compileopencl ...` to check compilation of the new code (this must be run from the `tests` directory in order to pick-up the compilation-related test fixtures).
  11. Check that any new/modified code passes pycodestyle (`py.test --pep8` or just `pycodestyle <python file>`)
  12. Check that any new/modified code passes pylint, i.e. is free from errors (but see note below) and has a score > 9/10.
- 13. Generate documentation (`cd PSyclone/docs; make latexpdf`) and check that it is up-to-date if new functionality has been added in the ticket
- 14. Check that any new functionality has been adequately described in the developers section.
+ 13. Generate User Guide (`cd PSyclone/doc/user_guide; make latexpdf`) and check that it is up-to-date if new functionality has been added in the ticket.
+ 14. Repeat for the Developers' Guide (`PSyclone/doc/developer_guide`) and check that the implementation details for any new functionality have been adequately described.
  15. Check that any new functionality has been reflected in the mindmap 'big picture' document.
  16. Check that the examples work (this is now done by Travis). Consider whether the ticket includes significant new functionality that would benefit from being demonstrated in an example (and if so, whether it is).
  17. If applicable, the reviewer should attempt to build the LFRic model using the version of PSyclone on the development branch. Bear in mind that the LFRic code/build-system might need to be modified in order to actually exercise the new PSyclone features introduced in the branch.
