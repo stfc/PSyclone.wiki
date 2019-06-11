@@ -42,7 +42,7 @@ Once a pull-request has passed code review, the code reviewer should merge the a
 
  1. Check-out the most recent version of the branch
  2. Check that all tests pass in this version (sanity check)
- 3. Generate psyclone.pdf and update the copy in the top-level directory
+ 3. Generate the User Guide (psyclone.pdf) and update the copy in the top-level directory
  4. Update the changelog in the top-level directory (using the text describing the Issue)
  5. Commit these changes and push branch to github
  6. On the pull-request page on github, request the branch be merged to master
