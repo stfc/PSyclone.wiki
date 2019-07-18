@@ -1,4 +1,4 @@
-The interface to any new or modified routine in fparser must be fully documented using Sphinx mark-up.
+The interface to any new or modified routine in PSyclone must be fully documented using Sphinx mark-up.
 An example of how to do this is shown below:
 
     def parse(alg_filename, api="", invoke_name="invoke", inf_name="inf",
@@ -20,6 +20,7 @@ An example of how to do this is shown below:
         :param line_length: A logical flag specifying whether we\
                             care about line lengths being longer ...
         :type line_length: bool
+
         :return: A 2-tuple containing the top-level node in the AST and an object\
                  describing all of the invoke()'s found in the Algorithm file
         :rtype: :py:class:`psyclone.psyGen.SubroutineGen`, :py:class:`psyclone.parser.Invokes`
@@ -29,8 +30,11 @@ An example of how to do this is shown below:
         :raises RuntimeError: If there is an error in the parsing.
 
         '''
+Some important details:
+1) Each section (description, parameter, return value, exceptions) must be separated by an empty line. Between the entries in one section there must not be an empty line.
+2) Sentences describing the function, a parameter, return value or exception should start with a capital letter, and end with a full stop. Be aware that even though the ``:return(s)::`` section might read like one sentence (``:return: the sum of all elements``), when the description is convert to HTML, the ``return`` and description are on different lines, and as such the description of the return value should be written as a stand-alone sentence.
+3) If a parameter description, type, return value or exception is continued to the next line, there must be a '\' continuation symbol at the end of each line. Align each continued line to start at the same column that the previous line starts with the text.
+4) If an argument type is a Python built-in (e.g. str, int or bool) then the type can be specified in-line with the argument description. However, if it is of a derived type then, for clarity, it should be specified in a separate `:type my_arg:` line.
+5) The type of a parameter or return value should be set in lower case letters, with no punctuation characters at the end. In HTML the type is set in parenthesis after the name of the parameter, which would include punctuation characters: ``parent (psyclone.f2pygen.SubroutineGen.) – the parent...``
+6) The closing ''' of the interface description can be at the end of a text line if the overall description is short. Otherwise it should be on a separate line, and there should be an empty line before the '''.
 
-Note that each different exception that the routine can raise is documented separately. If an argument
-type is a Python built-in (e.g. str, int or bool) then the type can be specified in-line with the
-argument description. However, if it is of a derived type then, for clarity, it should be specified in a
-separate `:type my_arg:` line.
