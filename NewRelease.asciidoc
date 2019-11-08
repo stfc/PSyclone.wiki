@@ -12,7 +12,8 @@
  9. Update the changelog. Commit and push
  10. Create a new tagged copy using git tag (`git tag -a x.y.z`)
  11. Push new tag (`git push --tags`)
- 12. Update information on the wiki pages (PSyclone page, latest release) ??? Should we update Met Office wiki ??
- 13. Tell lfric list we have a new release and summarise new features.
+ 12. Check that a) github has created a new release, b) pip has created a new release, c) read the docs stable
+     and latest has documentation from the latest release.
+ 13. Tell lfric list we have a new release and summarise relevant new features.
  14. Tell Karen, Holly, Marion Cc Michael, Luke that we have a new release and summarise interesting new features.
  15. Close issue.
