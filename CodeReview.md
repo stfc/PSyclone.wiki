@@ -26,7 +26,7 @@ marked as 'resolved' (i.e. the point has been dealt with to their satisfaction).
  14. Generate User Guide (`cd PSyclone/doc/user_guide; make latexpdf`) and check that it is up-to-date if new functionality has been added in the ticket.
  15. Repeat for the Developers' Guide (`PSyclone/doc/developer_guide`) and check that the implementation details for any new functionality have been adequately described.
  16. Check that any new functionality has been reflected in the mindmap 'big picture' document.
- 17. Check that the examples work (this is now done by Travis). Consider whether the ticket includes significant new functionality that would benefit from being demonstrated in an example (and if so, whether it is).
+ 17. Check that the examples work when compilation is enabled (`-c` flag to the `check_examples` script). Consider whether the ticket includes significant new functionality that would benefit from being demonstrated in an example (and if so, whether it is).
  18. If applicable, the reviewer should attempt to build the LFRic model using the version of PSyclone on the development branch. Bear in mind that the LFRic code/build-system might need to be modified in order to actually exercise the new PSyclone features introduced in the branch.
 
 Note that pylint doesn't understand pytest and therefore reports spurious errors of the form:
