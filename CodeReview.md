@@ -14,7 +14,7 @@ marked as 'resolved' (i.e. the point has been dealt with to their satisfaction).
  3. py.test must report 0 failures.
  4. Check that any x-failing tests are unaffected by the current Issue. (i.e. should they now pass?)
  5. Check that there are no TODOs in the code that refer to the current Issue/PR.
- 6. If a test using the disable_declaration_check fixture is modified then the test should be also be modified to remove the need for this fixture. If this results in this fixture no longer being used in any tests then the fixture should also be removed and issue #754 closed.
+ 6. If a test using the `disable_declaration_check` fixture is modified then the test should be also be modified to remove the need for this fixture. If this results in this fixture no longer being used in any tests then the fixture should also be removed and issue #754 closed.
  7. Use the "Files changed" tab on the pull request to review all code changes. Check that all code modifications are as pythonic as possible, well commented, easy to understand and that the code is correct. Comments and requests for changes may be made in-line on the "Files changed" tab. This makes it easier for the developer to see which part of the code is being discussed.
  8. If code changes suggested in 5. are not minor then return to developer to address.
  9. Check that the docstring in the containing method/function for any new/modified code describes its arguments (using sphinx markup notation). 
