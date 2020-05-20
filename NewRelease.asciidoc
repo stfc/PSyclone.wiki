@@ -14,6 +14,8 @@
  11. Push new tag (`git push --tags`)
  12. Check that a) github has created a new release, b) pip has created a new release, c) read the docs stable
      and latest has documentation from the latest release.
- 13. Tell lfric list we have a new release and summarise relevant new features.
- 14. Tell Karen, Holly, Marion Cc Michael, Luke that we have a new release and summarise interesting new features.
- 15. Close issue.
+ 13. If read the docs fails then login and force rebuild manually.
+ 14. If pypi upload fails (you can check the latest version on pypi and/or travis) then manually upload following: https://packaging.python.org/tutorials/packaging-projects. Currently the directions are: `<use python3>; pip install --upgrade setuptools wheel; <cd PSyclone>; python setup.py sdist bdist_wheel; pip install --upgrade twine; twine upload dist/*`
+ 15. Tell lfric list and PSyclone teams we have a new release and summarise relevant new features.
+ 16. Optionally: tell Karen, Holly, Marion Cc Michael, Luke that we have a new release and summarise interesting new features.
+ 17. Close issue.
