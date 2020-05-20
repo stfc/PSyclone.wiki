@@ -6,7 +6,7 @@
  4. Ensure that the release candidate works with a released version of fparser. As part of this, ensure that the line in the `.travis.yml` file that runs the `install_optional.sh` script does *not* have the "fparser" argument.
  5. Ensure that the `install_requires` line in `setup.py` specfies the *precise* version of fparser to use (e.g. 'fparser==0.0.8').
  6. Ensure that the version of fparser pointed to by the git submodule (PSyclone/external/fparser) is consistent
-    with the release of fparser specified in `setup.py`. cd submodule_name; git checkout master <or required version>; git pull; cd ..; git add submodule_name; git commit (if you want to at this point)
+    with the release of fparser specified in `setup.py`. `cd submodule_name; git checkout master <or required version>; git pull; cd ..; git add submodule_name; git commit (if you want to at this point)`
  7. Update the version number in src/psyclone/version.py. Commit and push
  8. Regenerate PSyclone.pdf. Commit and push
  9. Update the changelog. Commit and push
