@@ -8,6 +8,8 @@ Guidelines for creating a new release are [[here|NewRelease]].
 
 Presentations and publications about PSyclone can be found [[here|Presentations]].
 
+Current and near future work on LFRic can be found [[here|LFRicPlans]].
+
 ## Description
 
 PSyclone is a code generation and optimisation environment for the GungHo PSy layer.
