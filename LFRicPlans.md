@@ -14,8 +14,8 @@ This page outlines the current work and near-term proposed work in PSyclone that
 ### General
 * [TBD] use algorithm field name analysis (see functionality) to determine how many more field function spaces are known at compile time. Particularly look for any_space changing to a discontinuous space. Check if any are in significant routines. If so, check for any performance benefit.
 ### CPU
-* [in progress] Add Wolfgang's libxmm matvec optimisation to PSycloneBench and test benefits on Skylake SfP and Broadwell Scarf. Also try out on LFRic with and without his optimisation to compute directly if ndofs are both 1. Report results to Met Office and TING. Add support in PSyclone if the benefit is worth it.
-* [TBD] Check Sergi's matvec optimisations a) code restructuring (k-inner) b) data-layout re-ordering c) block-colouring and d) kernel constant on matrix vector. Confirm previous Skylake results using SfP. Check Broadwell results on Scarf. Report results to Met Office and TING.
+* [in progress PSycloneBench PR #34] Add Wolfgang's libxmm matvec optimisation to PSycloneBench and test benefits on Skylake SfP and Broadwell Monsoon. Also try out on LFRic with and without his optimisation to compute directly if ndofs are both 1. Report results to Met Office and TING. Add support in PSyclone if the benefit is worth it.
+* [in progress PSycloneBench PR #34] Check Sergi's matvec optimisations a) code restructuring (k-inner) b) data-layout re-ordering c) block-colouring and d) kernel constant on matrix vector. Confirm previous Skylake results using SfP. Check Broadwell results on Monsoon. Report results to Met Office and TING.
 * [TBD] Add transformation to support multiple specialised versions of matvec at runtime allowing them to use the Kernel Constant optimisations. Test on matvec kernel and full code on Skylake SfP. Report results to Met Office and TING.
 ### GPU
 * [TBD] Recreate matvec benchmark examples from Alan Gray, test their performance on Glados and add them to the PSycloneBench repo. This will give us base performance results for a hand tuned version of the matvec benchmark
