@@ -2,6 +2,8 @@
 
 ## Useful links
 
+[[xx|installation-issues]]
+
 Guidelines for requesting and performing a code review are [[here|CodeReview]], including details about the [[Interface Markup|InterfaceMarkup]].
 
 Guidelines for creating a new release are [[here|NewRelease]].
