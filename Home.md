@@ -2,7 +2,7 @@
 
 ## Useful links
 
-[[xx|installation-issues]]
+Information on any reported [[installation issues|installation-issues]].
 
 Guidelines for requesting and performing a code review are [[here|CodeReview]], including details about the [[Interface Markup|InterfaceMarkup]].
 
