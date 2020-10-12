@@ -7,7 +7,7 @@
  5. Ensure that the `install_requires` line in `setup.py` specfies the *precise* version of fparser to use (e.g. 'fparser==0.0.8').
  6. Ensure that the version of fparser pointed to by the git submodule (PSyclone/external/fparser) is consistent
     with the release of fparser specified in `setup.py`. `cd submodule_name; git checkout master <or required version>; git pull; cd ..; git add submodule_name; git commit (if you want to at this point)`
- 7. Update the version number in src/psyclone/version.py *and* in doc/reference_guide/doxygen.config. Commit and push.
+ 7. Update the version number in src/psyclone/version.py, doc/reference_guide/doxygen.config and doc/reference_guide/source/conf.py. Also check that the copyright dates in those files are correct. Commit and push.
  8. Regenerate PSyclone.pdf. Commit and push
  9. Update the changelog. Commit and push
  10. Create a new tagged copy using git tag (`git tag -a x.y.z`)
