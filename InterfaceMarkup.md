@@ -37,4 +37,5 @@ Some important details:
 4) If an argument type is a Python built-in (e.g. str, int or bool) then the type can be specified in-line with the argument description. However, if it is of a derived type then, for clarity, it should be specified in a separate `:type my_arg:` line.
 5) The type of a parameter or return value should be set in lower case letters, with no punctuation characters at the end. In HTML the type is set in parenthesis after the name of the parameter, which would include punctuation characters: ``parent (psyclone.f2pygen.SubroutineGen.) – the parent...``
 6) The closing ''' of the interface description can be at the end of a text line if the overall description is short. Otherwise it should be on a separate line, and there should be an empty line before the '''.
+7) When an argument can be one of a number of subclasses of a parent class then the argument should be specified as "subclass of <class>". For example `:rtype: subclass of :py:class:'psyclone.psyir.nodes.Node'`
 
