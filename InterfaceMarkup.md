@@ -9,6 +9,40 @@ An example of how to do this is shown below:
         invocation calls in the algorithm specification and any associated kernel
         implementations.
 
+        Code examples that are able to be checked using doctest can be added
+        like this:
+
+        .. doctest::
+           >>> from psyclone.domain.nemo.transformations import \\
+           ...     NemoAllArrayAccess2LoopTrans
+           >>> from psyclone.psyir.backend.fortran import FortranWriter
+           >>> from psyclone.psyir.frontend.fortran import FortranReader
+           >>> from psyclone.psyir.nodes import Assignment
+           >>> code = ("program example\\n"
+           ...         "  real a(10,10), b(10,10)\\n"
+           ...         "  integer :: n\\n"
+           ...         "  a(1,n-1) = b(1,n-1)\\n"
+           ...         "end program example\\n")
+           >>> psyir = FortranReader().psyir_from_source(code)
+           >>> assignment = psyir.walk(Assignment)[0]
+           >>> NemoAllArrayAccess2LoopTrans().apply(assignment)
+           >>> print(FortranWriter()(psyir))
+           program example
+             real, dimension(10,10) :: a
+             real, dimension(10,10) :: b
+             integer :: n
+             integer :: ji
+             integer :: jj
+           <BLANKLINE>
+             do ji = 1, 1, 1
+               do jj = n - 1, n - 1, 1
+                 a(ji,jj) = b(ji,jj)
+               enddo
+             enddo
+           <BLANKLINE>
+           end program example
+           <BLANKLINE>
+
         :param str alg_filename: The file containing the algorithm specification.
         :param str invoke_name: The expected name of the invocation calls in the\
                                 algorithm specification
@@ -39,4 +73,7 @@ Some important details:
 6) The closing ''' of the interface description can be at the end of a text line if the overall description is short. Otherwise it should be on a separate line, and there should be an empty line before the '''.
 7) When an argument can be one of a number of subclasses of a parent class then the argument should be specified as "subclass of <class>". For example `:rtype: subclass of :py:class:'psyclone.psyir.nodes.Node'`
 8) If the routine can raise many (>~3) exceptions of the same type then, rather than list them all separately, they may be summarised, e.g. `:raises TypeError: if any of the supplied arguments are of the wrong type.`.
-
+9) If runnable code examples are provided then they should run successfully using doctest ``python -m doctest -c file.rst``
+10) ``.. doctest::`` is required if the output contains indentation as otherwise sphinx complains.
+11) Python code should be preceded by ``>>>`` and continuation lines by ``...``
+12) Any blank lines in the output should be replaced with ``<BLANKLINE>``
