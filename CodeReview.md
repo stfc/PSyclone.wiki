@@ -1,7 +1,7 @@
 ## Requesting a Code Review
 
 In order to request a code review you must create a pull request (PR) on GitHub.
-Once you are happy that your PR is ready for review please give it the "ready for review" label and request a review from one or more people. (Rupert [`rupertford`], Andy [`arporter`], Sergi [`sergisiso`], Iva [`teranivy`] or Joerg [`hiker`] are your current options.) Although you can request a review from multiple people, only one review actually needs to be performed.
+Once you are happy that your PR is ready for review please give it the "ready for review" label and request a review from one or more people. (Rupert [`rupertford`], Andy [`arporter`], Sergi [`sergisiso`], Iva [`TeranIvy`] or Joerg [`hiker`] are your current options.) Although you can request a review from multiple people, only one review actually needs to be performed.
 
 A review is performed in GitHub by creating comments on points in the code that need attention. The PR author may respond to these comments and the result is a 'conversation'. It is up to the reviewer to decide when a conversation can be
 marked as 'resolved' (i.e. the point has been dealt with to their satisfaction).
@@ -50,8 +50,8 @@ Once a pull-request has passed code review, the code reviewer should merge the a
  2. Check that all tests pass in this version (sanity check)
  3. Generate the User Guide (psyclone.pdf) and update the copy in the top-level directory
  4. Update the changelog in the top-level directory (using the text describing the Issue)
- 5. Commit these changes and push branch to github
- 6. On the pull-request page on github, request the branch be merged to master
+ 5. Commit these changes and push branch to GitHub
+ 6. On the pull-request page on GitHub, request the branch be merged to master
  7. Checkout the latest master branch and check that all tests still pass!
  8. Check that the examples all run OK (`cd PSyclone/examples; ./check_examples`)
  9. Delete the original branch
@@ -71,4 +71,4 @@ To count the number of times each test algorithm is actually used in a test:
     for i in 1*.f90; do echo $i; grep -c $i ../../*.py | awk 'BEGIN{FS=":"};{count+=$2};END{print count}'; done
 
 Be aware that, particularly for long filenames, this grep may not work because the name might be broken
-over more than one line in the python file.
+over more than one line in the Python file.
