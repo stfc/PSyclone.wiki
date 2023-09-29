@@ -1,6 +1,6 @@
 == Guidelines for a new PSyclone Release ==
 
- 1. Create a "new api" Issue. e.g. #337
+ 1. Create a "new release" Issue. e.g. #337
  2. Check out (or update local copy of) the master branch.
  3. Ensure master is frozen.
  4. Ensure that the release candidate works with a released version of fparser. As part of this, ensure that the line in the `PSyclone/.github/workflows/python-package.yml` file that separately installs the fparser submodule from the git submodule (`pip install external/fparser`) is commented out.
@@ -19,5 +19,5 @@ too but these will typically require editing to make them more user friendly.
  14. Manually upload the release to pypi by doing the following: https://packaging.python.org/tutorials/packaging-projects. Currently the directions are: `<use python3>; pip install --upgrade setuptools wheel; <cd PSyclone>; python setup.py sdist bdist_wheel; pip install --upgrade twine; twine upload dist/*`
  12. Check that a) pypi has created a new release, b) read the docs stable and latest has documentation from the latest release.
  13. Tell lfric list and PSyclone teams we have a new release and summarise relevant new features.
- 14. Optionally: tell Karen, Holly, Marion Cc Michael, Luke that we have a new release and summarise interesting new features.
+ 14. Optionally: tell Karen, Holly, Marion that we have a new release and summarise interesting new features.
  15. Close issue.
