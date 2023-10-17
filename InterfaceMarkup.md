@@ -69,11 +69,12 @@ Some important details:
 3) If a parameter description, type, return value or exception is continued to the next line, then each continued line must be aligned consistently. For long lines this is typically an additional four spaces of indent or, for short lines, they may be aligned with the start
 of the description on the first line. Examples of both are shown above.
 4) If an argument type is a Python built-in (e.g. str, int or bool) then the type can be specified in-line with the argument description. However, if it is of a derived type then, for clarity, it should be specified in a separate `:type my_arg:` line.
-5) The type of a parameter or return value should be set in lower case letters, with no punctuation characters at the end. In HTML the type is set in parenthesis after the name of the parameter, which would include punctuation characters: ``parent (psyclone.f2pygen.SubroutineGen.) – the parent...``
-6) The closing ''' of the interface description can be at the end of a text line if the overall description is short. Otherwise it should be on a separate line, and there should be an empty line before the '''.
-7) When an argument can be one of a number of subclasses of a parent class then the argument should be specified as "subclass of <class>". For example `:rtype: subclass of :py:class:'psyclone.psyir.nodes.Node'`
-8) If the routine can raise many (>~3) exceptions of the same type then, rather than list them all separately, they may be summarised, e.g. `:raises TypeError: if any of the supplied arguments are of the wrong type.`.
-9) If runnable code examples are provided then they should run successfully using doctest ``python -m doctest -c file.rst``
-10) ``.. doctest::`` is required if the output contains indentation as otherwise sphinx complains.
-11) Python code should be preceded by ``>>>`` and continuation lines by ``...``
-12) Any blank lines in the output should be replaced with ``<BLANKLINE>``
+5) If Python type-hinting is used in the definition of the class/method then the type information should be omitted from the docstring.
+6) The type of a parameter or return value should be set in lower case letters, with no punctuation characters at the end. In HTML the type is set in parenthesis after the name of the parameter, which would include punctuation characters: ``parent (psyclone.f2pygen.SubroutineGen.) – the parent...``
+7) The closing ''' of the interface description can be at the end of a text line if the overall description is short. Otherwise it should be on a separate line, and there should be an empty line before the '''.
+8) When an argument can be one of a number of subclasses of a parent class then the argument should be specified as "subclass of <class>". For example `:rtype: subclass of :py:class:'psyclone.psyir.nodes.Node'`
+9) If the routine can raise many (>~3) exceptions of the same type then, rather than list them all separately, they may be summarised, e.g. `:raises TypeError: if any of the supplied arguments are of the wrong type.`.
+10) If runnable code examples are provided then they should run successfully using doctest ``python -m doctest -c file.rst``
+11) ``.. doctest::`` is required if the output contains indentation as otherwise sphinx complains.
+12) Python code should be preceded by ``>>>`` and continuation lines by ``...``
+13) Any blank lines in the output should be replaced with ``<BLANKLINE>``
