@@ -2,7 +2,7 @@
 
 ## Useful links
 
-LFRic [[tickets and code[lfric-tickets-and-code]]
+LFRic [[tickets and code|lfric-tickets-and-code]].
 
 Information on any reported [[installation issues|installation-issues]].
 
