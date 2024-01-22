@@ -62,7 +62,7 @@ Once a pull-request has passed code review, the code reviewer should merge the a
 
 Note that only users with the Admin role are able to launch integration tests and see the results.
 
-If you are a reviewer, go to the [PSyclone Github Actions tab](https://github.com/stfc/PSyclone/actions), then click on the "Push to private" workflow in the list on the left hand side. This will display the "This workflow has a workflow_dispatch event trigger." message. Click on the corresponding "Run workflow" button, select the appropriate branch and Run. After a few seconds a new "Push to private" action will appear with a yellow icon saying "pending"; click this, go to "Review" and press "Approve". After at least half an hour go to the [private mirror repository](https://github.com/stfc/PSyclone-mirror/actions/) to see the results.
+If you are a reviewer, go to the [PSyclone Github Actions tab](https://github.com/stfc/PSyclone/actions), then click on the "Push to private" workflow in the list on the left hand side. This will display the "This workflow has a workflow_dispatch event trigger." message. Click on the corresponding "Run workflow" button, select the appropriate branch and Run. After a few seconds a new "Push to private" action will appear with a yellow icon saying "pending"; click this, go to "Review" and press "Approve". This will push the selected branch to a private, mirror repository which will then run the integration tests. After at least an hour, go to the [private mirror repository](https://github.com/stfc/PSyclone-mirror/actions/) to see the results.
 
 ## Verifying that test kernels/algorithms are actually used in tests
 
