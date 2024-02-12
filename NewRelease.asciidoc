@@ -11,7 +11,7 @@
  7. Use GitHub to create a draft new release: https://github.com/stfc/PSyclone/releases. It will auto-generate release notes if you ask it
 too but these will typically require editing to make them more user friendly.
  8. Check that all PSyclone developers are happy with the draft release.
- 9. Update the version number in src/psyclone/version.py, doc/reference_guide/doxygen.config and doc/reference_guide/source/conf.py. Also check that the copyright dates in those files are correct. Commit and push.
+ 9. Update the version number in `src/psyclone/version.py`, `doc/reference_guide/doxygen.config`. Also check that the copyright dates in the latter file as well as the `doc/{user_guide,developer_guide,reference_guide/source}/conf.py` files are correct. Commit and push.
  10. Regenerate PSyclone.pdf. Commit and push.
  11. Update the changelog. Commit and push.
  12. Once the master branch on GitHub has all these changes, use GitHub to create the release using the draft created at step 7.
