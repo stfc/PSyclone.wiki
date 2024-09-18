@@ -53,10 +53,8 @@ Once a pull-request has passed code review, the code reviewer should merge the a
  4. Update the changelog in the top-level directory (using the text describing the Issue)
  5. Commit these changes and push branch to GitHub
  6. On the pull-request page on GitHub, request the branch be merged to master
- 7. Checkout the latest master branch and check that all tests still pass!
- 8. Check that the examples all run OK (`cd PSyclone/examples; ./check_examples`)
- 9. Delete the original branch
- 10. Close the associated issue 
+ 8. Delete the original branch
+ 9. Close the associated issue (if appropriate and if GitHub hasn't already done so)
 
 ## Launching the Integration Tests
 
