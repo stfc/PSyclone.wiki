@@ -11,13 +11,18 @@
  7. Use GitHub to create a draft new release: https://github.com/stfc/PSyclone/releases. It will auto-generate release notes if you ask it
 too but these will typically require editing to make them more user friendly.
  8. Check that all PSyclone developers are happy with the draft release.
- 9. Update the version number in `src/psyclone/version.py`, `doc/reference_guide/doxygen.config`. Also check that the copyright dates in the latter file as well as the `doc/{user_guide,developer_guide,reference_guide/source}/conf.py` files are correct. Commit and push.
- 10. Regenerate PSyclone.pdf. Commit and push.
- 11. Update the changelog. Commit and push.
+ 9. Update the version number in `src/psyclone/version.py`, `doc/reference_guide/doxygen.config`. Also check that the copyright dates in the latter file as well as the `doc/{user_guide,developer_guide,reference_guide/source}/conf.py` files are correct. Commit.
+ 10. Regenerate PSyclone.pdf. Commit.
+ 11. Update the changelog. Commit and push to GitHub.
  12. Once the master branch on GitHub has all these changes, use GitHub to create the release using the draft created at step 7.
  13. If read the docs fails then login and force rebuild manually.
  14. Manually upload the release to pypi by doing the following: https://packaging.python.org/tutorials/packaging-projects. Currently the directions are: `<use python3>; pip install --upgrade setuptools wheel; <cd PSyclone>; python setup.py sdist bdist_wheel; pip install --upgrade twine; twine upload dist/*`
- 12. Check that a) pypi has created a new release, b) read the docs stable and latest has documentation from the latest release.
- 13. Tell lfric list and PSyclone teams we have a new release and summarise relevant new features.
- 14. Optionally: tell Karen, Holly, Marion that we have a new release and summarise interesting new features.
- 15. Close issue.
+ 15. Update PSyclone in upstream Spack:
+   * Create a fork of the Spack repo (https://github.com/spack/spack);
+   * Create a branch in this fork for the version update;
+   * Use `spack edit py-psyclone` to update the PSyclone package;
+   * Create a pull request on the Spack repo for this branch;
+ 15. Check that a) pypi has created a new release, b) read the docs stable and latest has documentation from the latest release.
+ 16. Tell lfric list and PSyclone teams we have a new release and summarise relevant new features.
+ 17. Optionally: tell Karen, Holly, Marion that we have a new release and summarise interesting new features.
+ 18. Close issue.
