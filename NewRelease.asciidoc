@@ -23,6 +23,7 @@ too but these will typically require editing to make them more user friendly.
    * Use `spack edit py-psyclone` to update the PSyclone package;
    * Create a pull request on the Spack repo for this branch;
  15. Check that a) pypi has created a new release, b) read the docs stable and latest has documentation from the latest release.
- 16. Tell lfric list and PSyclone teams we have a new release and summarise relevant new features.
- 17. Optionally: tell Karen, Holly, Marion that we have a new release and summarise interesting new features.
- 18. Close issue.
+ 16. Update Zenodo with the new release;
+ 17. Tell lfric list and PSyclone teams we have a new release and summarise relevant new features.
+ 18. Optionally: tell Karen, Holly, Marion that we have a new release and summarise interesting new features.
+ 19. Close issue.
