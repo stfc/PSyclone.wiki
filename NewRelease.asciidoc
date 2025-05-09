@@ -28,7 +28,7 @@ __VERSION__ = f"{__MAJOR__:d}.{__MINOR__:d}.{__MICRO__:d}"
 ```
  15. Manually upload the release to pypi by doing the following: https://packaging.python.org/tutorials/packaging-projects. Currently the directions are: `<use python3>; pip install --upgrade setuptools wheel; <cd PSyclone>; python setup.py sdist bdist_wheel; pip install --upgrade twine; twine upload dist/*`
  16. Revert your local changes to `version.py`;
- 17. Update PSyclone in upstream Spack:
+ 17. Update PSyclone in upstream Spack and Conda:
    * Create a fork of the Spack repo (https://github.com/spack/spack);
    * Create a branch in this fork for the version update;
    * Use `spack edit py-psyclone` to update the PSyclone package;
