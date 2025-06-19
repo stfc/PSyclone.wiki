@@ -25,4 +25,4 @@ This page outlines the current work and near-term proposed work in PSyclone that
 
 ## Organising current issues
 
-This is a draft, and will be linked to [https://github.com/stfc/PSyclone/projects?query=is%3Aopen](PSyclone projects).
+This is a draft, and will be linked to [PSyclone projects](https://github.com/stfc/PSyclone/projects?query=is%3Aopen).
