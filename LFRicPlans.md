@@ -22,3 +22,7 @@ This page outlines the current work and near-term proposed work in PSyclone that
 * [TBD] Make use of existing PSyclone OpenACC transformations (Kernels, parallel, region, loop) to generate a naive OpenACC version of the matvec benchmark. Get it working correctly and extend PSyclone if necessary.
 * [TBD] Add transformations to PSyclone to re-create the optimised version by Alan Gray. Test performance as we go along.
 * [TBD] Try out additional code modifications manually. In particular, 1) test restructured and data-reordered versions of matvec and 2) remove colouring, replacing with locks. Add transformations to support these where possible if there is any performance benefit.
+
+## Organising current issues
+
+This is a draft, and will be linked to [https://github.com/stfc/PSyclone/projects?query=is%3Aopen](PSyclone projects).
