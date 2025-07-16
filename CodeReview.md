@@ -52,8 +52,8 @@ Once a pull-request has passed code review, the code reviewer should merge the a
     ```
  4. Commit these changes and push branch to GitHub:
     ```bash
-    git add changelog psyclone.pdf
-    git commit -m "#<issue-number> update changelog and UG"
+    git add changelog
+    git commit -m "#<issue-number> update changelog"
     git push
     ```
  5. On the pull-request page on GitHub, request the branch be merged to master
