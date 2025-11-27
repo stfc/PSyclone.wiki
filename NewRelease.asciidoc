@@ -31,7 +31,8 @@ __VERSION__ = f"{__MAJOR__:d}.{__MINOR__:d}.{__MICRO__:d}"
 11. Optionally: tell Karen, Holly, Marion that we have a new release and summarise interesting new features.
 12. Close issue.
 
-After the release
+After the release:
+
 1. Revert your changes to `version.py`;
 2. Revert your changes for fparser.
 
