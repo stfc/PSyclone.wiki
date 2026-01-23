@@ -1,7 +1,7 @@
 ## Requesting a Code Review
 
 In order to request a code review you must create a pull request (PR) on GitHub.
-Once you are happy that your PR is ready for review please give it the "ready for review" label and request a review from one or more people. (Andy [`arporter`], Sergi [`sergisiso`], Iva [`TeranIvy`] or Joerg [`hiker`] are your current options.) Although you can request a review from multiple people, only one review actually needs to be performed.
+Once you are happy that your PR is ready for review please give it the "ready for review" label and request a review from one or more people. (Andy [`arporter`], Sergi [`sergisiso`], Aidan [`LonelyCat124`] Iva [`TeranIvy`] or Joerg [`hiker`] are your current options.) Although you can request a review from multiple people, only one review actually needs to be performed.
 
 A review is performed in GitHub by creating comments on points in the code that need attention. The PR author needs to respond to each of these comments and the result is a 'conversation'. It is up to the reviewer to decide when a conversation can be
 marked as 'resolved' (i.e. the point has been dealt with to their satisfaction).
